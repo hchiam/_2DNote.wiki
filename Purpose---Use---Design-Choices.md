@@ -1,0 +1,1 @@
+See https://github.com/hchiam/_2DNote#_2dnote-2d-note-generator
