@@ -1,0 +1,1 @@
+See https://github.com/hchiam/_2DNote#can-i-include-it-in-my-own-html-code
